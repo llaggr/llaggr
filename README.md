@@ -5,12 +5,13 @@ I primarily work in C++, but I enjoy adapting to different technologies dependin
 
 ## Areas of Interest
 
-- C++
+- Cybersecurity & Networking
 - Linux & terminal-based environments
-- Algorithms & data structures
 - Systems programming
-- Debugging & GDB
-- Cybersecurity & CTFs
+- Algorithms & data structures
+- Mathamatics
+- C++
+
 <!--
 **llaggr/llaggr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
