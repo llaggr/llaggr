@@ -9,7 +9,7 @@ I primarily work in C++, but I enjoy adapting to different technologies dependin
 - Linux & terminal-based environments
 - Systems programming
 - Algorithms & data structures
-- Mathamatics
+- Mathematics
 - C++
 
 <!--
